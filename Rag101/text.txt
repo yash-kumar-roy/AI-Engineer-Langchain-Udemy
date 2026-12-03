@@ -1,0 +1,210 @@
+YASH KUMAR ROY — PERSONAL PROFILE
+Knowledge-base document for Retrieval-Augmented Generation (RAG) testing
+
+DOCUMENT PURPOSE
+This document is a structured profile about Yash Kumar Roy. It is intended as sample source material for testing document ingestion, chunking, embedding, retrieval, and question answering in a RAG application. Information below is based on details previously supplied by Yash. Items marked “status to confirm” should not be treated as confirmed current facts.
+
+1. PERSONAL AND PROFESSIONAL OVERVIEW
+Name: Yash Kumar Roy
+Professional focus: Data Science, Artificial Intelligence, Machine Learning, and AI Engineering.
+Background: Computer Science and Engineering.
+Region of origin: Uttarakhand, India.
+Previously stated city of residence: Bengaluru, India.
+Current professional direction: Building practical software and AI applications, learning modern LLM systems, and strengthening skills for AI Engineering roles.
+
+2. EDUCATION
+Undergraduate degree:
+- Degree: Bachelor of Technology (B.Tech)
+- Field: Computer Science and Engineering
+- Institution: Govind Ballabh Pant Institute of Engineering and Technology (GBPIET)
+- Location: Pauri Garhwal, Uttarakhand
+- Percentage previously reported: 70.15%
+
+Postgraduate and continuing education:
+- Programme: Executive Post Graduate Programme (EPGP) in Data Science and AI
+- Institution: IIIT Bengaluru
+- Previously stated expected completion: June 2025
+- Completion status: To be confirmed.
+
+- Programme: Master of Science (M.S.) in Data Science
+- Institution: Liverpool John Moores University
+- Previously stated expected completion: June 2026
+- Completion status: To be confirmed.
+
+3. PROFESSIONAL EXPERIENCE
+Data Science Intern — AI Variant
+- Previously reported period: July 2023 to March 2024.
+- Work area: Data Science.
+- Reported contribution: Improved forecasting accuracy by approximately 15%.
+- The exact project, metric definition, and evaluation baseline should be confirmed before using this figure in formal claims.
+
+Learning & Development Manager — Sequence Surfaces LLP
+- Previously reported start: May 2026.
+- Previously reported status: Present (as of the information supplied).
+- Responsibilities described:
+  * Lead end-to-end learning and development activities.
+  * Support employee onboarding.
+  * Coordinate recruitment and HR operations.
+  * Partner with payroll stakeholders.
+  * Support Rewards & Recognition initiatives.
+  * Develop standard operating procedures (SOPs).
+  * Develop competency frameworks.
+  * Create training content and learning programmes.
+
+4. TECHNICAL SKILLS
+Programming:
+- Python
+- Core Java
+
+Data science and machine learning:
+- NumPy
+- Pandas
+- SciPy
+- Scikit-learn
+- TensorFlow
+- Keras
+
+Data visualisation and business intelligence:
+- Matplotlib
+- Seaborn
+- Power BI
+- Tableau
+
+Databases and productivity:
+- MySQL
+- Microsoft Excel
+- Jupyter Notebook
+- Git and GitHub
+
+Application development and AI ecosystem:
+- Streamlit
+- Flask
+- FastAPI
+- LangChain
+- LlamaIndex
+- Hugging Face
+- Transformers
+- Diffusers
+- OpenAI API
+- Mistral
+- Ollama
+- n8n
+- Twilio
+- ElevenLabs
+
+5. SELECTED DATA SCIENCE PROJECTS
+Telecom Churn Prediction
+- Previously reported date: August 2024.
+- Problem: Predict whether a telecom customer is likely to churn.
+- Reported approach: Logistic Regression.
+- Reported accuracy: 93%.
+- RAG note: The dataset, train/test split, class balance, and evaluation details were not supplied.
+
+Bankruptcy Risk Prediction
+- Previously reported date: March 2024.
+- Problem: Predict potential business bankruptcy risk.
+- Reported approach: Random Forest.
+- Reported accuracy: 91%.
+- RAG note: The dataset, target definition, validation method, and class balance were not supplied.
+
+Oil Price Prediction
+- Previously reported date: January 2024.
+- Problem: Forecast oil prices using time-series methods.
+- Reported approach: ARIMA.
+- Reported RMSE: 22.43.
+- RAG note: The forecast horizon, price unit, dataset period, and benchmark were not supplied.
+
+6. AI, LLM, AND RAG INTERESTS
+Yash has explored building Retrieval-Augmented Generation systems using PDF and Word documents. Topics of interest include:
+- Document loading and parsing.
+- Data cleaning and extraction quality.
+- Chunking strategies and chunk-size selection.
+- Embedding models and vector databases.
+- Similarity search and retrieving relevant chunks.
+- Prompt construction and context injection.
+- Using LLM APIs and locally hosted models.
+- LangChain and LlamaIndex.
+- Building practical question-answering applications over personal or business documents.
+
+A central RAG learning question is why a long document is split into chunks rather than passed to an LLM all at once. Chunking makes retrieval more targeted, reduces irrelevant context, and helps fit context-window and cost constraints. A retriever typically embeds the query and compares it with stored chunk embeddings to find semantically similar passages. The exact retrieval method depends on the vector store and retriever configuration.
+
+7. SOFTWARE AND PRODUCT PROJECTS
+HRMS application:
+- An Android application has been developed using React Native.
+- The project has included work on employee workflows, task management, notifications, and related HR operations.
+- Firebase has been used for Android notifications.
+- iOS support and deployment options have also been explored.
+
+Karo task-management application:
+- Product name selected: Karo.
+- Concept: A task-management system where users can connect and assign tasks using a unique PIN.
+- Organisation support: Users may belong to multiple organisations.
+- Organisation invitations should require acceptance.
+- Task views discussed include All, General, and organisation-specific sections.
+- Workflow concepts discussed include multiple assignees, supervisors, approvals, remarks, reminders, location capture, sequential and parallel steps, calendar integration, extensions, and incentives.
+
+AI calling system:
+- Explored an AI-assisted calling workflow using Twilio, ElevenLabs, and OpenAI.
+- Intended capabilities include call handling, call recording where legally and technically permitted, transcription, call summaries, and storage of call feedback for training and reporting.
+
+8. DEVELOPMENT AND DEPLOYMENT EXPERIENCE
+Tools and technologies explored include:
+- Git and GitHub for source control.
+- Node.js applications and MERN-stack projects.
+- React and Vite front ends.
+- Nginx reverse proxy configuration.
+- Hostinger VPS hosting.
+- PM2 process management.
+- SSL certificate setup using Certbot.
+- MongoDB.
+- Environment-variable configuration and deployment troubleshooting.
+
+A previously discussed deployment project used the domain grn.salestracker.in, a Node.js backend, a built client application, Nginx, and PM2. This is historical project context and should not be assumed to describe the current deployment state.
+
+9. CAREER AND LEARNING GOALS
+Yash has expressed interest in preparing for AI Engineer roles, including opportunities asking for approximately one to three years of relevant experience. Topics of study have included:
+- Python programming and problem solving.
+- Statistics for Data Science.
+- Machine learning fundamentals and evaluation.
+- Neural networks and deep learning.
+- Transformers and large language models.
+- LLM application development.
+- AI agents and tool use.
+- RAG architecture and evaluation.
+- Ethical hacking fundamentals as a separate learning interest.
+
+A previously discussed routine involved office hours of approximately 10:00 AM to 7:00 PM, reaching home around 8:00 PM, and a goal of studying for one to two hours per day. Treat this schedule as historical and verify before relying on it.
+
+10. PUBLIC PROFESSIONAL LINKS
+LinkedIn: https://www.linkedin.com/in/yashkumarroy/
+GitHub: https://github.com/SpidY21
+LeetCode: https://leetcode.com/SpidY90180/
+
+11. RAG TEST QUESTIONS
+Use these questions to test retrieval and answer grounding:
+1. What is Yash Kumar Roy’s undergraduate degree and field of study?
+2. Which institute did Yash attend for his B.Tech?
+3. What postgraduate Data Science programme did Yash pursue at IIIT Bengaluru?
+4. What was the previously stated expected completion date for the M.S. in Data Science?
+5. Where did Yash work as a Data Science Intern, and during which period?
+6. What forecasting improvement was previously reported during the internship?
+7. What is Yash’s reported role at Sequence Surfaces LLP?
+8. Name four responsibilities associated with Yash’s Learning & Development Manager role.
+9. Which algorithm was used for the Telecom Churn Prediction project, and what accuracy was reported?
+10. Which algorithm was used for Bankruptcy Risk Prediction?
+11. What was the reported RMSE for the Oil Price Prediction project?
+12. Name five tools or frameworks Yash has explored for AI or LLM development.
+13. What is the name of Yash’s task-management application?
+14. What is the unique-PIN concept behind Karo?
+15. Which technologies were explored for the AI calling system?
+16. Which source-control platform does Yash use?
+17. What is Yash’s stated professional direction?
+18. What are the three public professional profile links listed in this document?
+
+12. IMPORTANT DATA-QUALITY NOTES
+- This document contains a mixture of education, work, project, technical, and historical project details.
+- Some dates and outcomes were previously reported by Yash and have not been independently verified.
+- Expected education completion dates are historical expectations, not proof of graduation.
+- Project accuracy and RMSE figures are reported values; the underlying datasets and evaluation methods are not included.
+- Past deployment details, study schedules, and technology choices may have changed.
+- If a question cannot be answered from this document, a reliable RAG system should say that the information is not available in the retrieved context rather than inventing an answer.
